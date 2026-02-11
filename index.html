@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jose Manzano | Ingeniero de Sistemas</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">JM.</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hola, soy</p>
+                <h1 class="name">Jose Manzano</h1>
+                <h2 class="title">Ingeniero de Sistemas</h2>
+                <p class="description">Apasionado por crear soluciones tecnológicas eficientes, escalables y con
+                    experiencias de usuario excepcionales.</p>
+                <div class="cta-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="#contacto" class="btn btn-outline">Contáctame</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for profile image, using a generic tech illustration for now -->
+                <div class="blob-bg"></div>
+                <img src="https://via.placeholder.com/400x400/3b82f6/ffffff?text=JM" alt="Jose Manzano"
+                    class="profile-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="sobre-mi" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Soy un <strong>Ingeniero de Sistemas</strong> con experiencia en el ciclo completo de desarrollo
+                        de software. Me especializo en analizar problemas complejos y transformarlos en interfaces
+                        intuitivas y sistemas robustos.</p>
+                    <p>Mi enfoque combina las mejores prácticas de ingeniería con un diseño moderno y centrado en el
+                        usuario. Siempre estoy aprendiendo nuevas tecnologías para mantenerme a la vanguardia en este
+                        campo en constante evolución.</p>
+
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>+
+                            <span class="stat-label">Años de Experiencia</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="20">0</span>+
+                            <span class="stat-label">Proyectos Completados</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="10">0</span>+
+                            <span class="stat-label">Clientes Felices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <article class="project-card">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/600x400/1e293b/64748b?text=Sistema+de+Gestión"
+                            alt="Proyecto 1">
+                        <div class="card-overlay">
+                            <a href="#" class="btn-icon"><i class="fas fa-link"></i></a>
+                            <a href="#" class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sistema de Gestión Integral</h3>
+                        <p>Plataforma web para la administración de recursos empresariales con dashboard en tiempo real.
+                        </p>
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/600x400/1e293b/64748b?text=App+Móvil+Finanzas"
+                            alt="Proyecto 2">
+                        <div class="card-overlay">
+                            <a href="#" class="btn-icon"><i class="fas fa-link"></i></a>
+                            <a href="#" class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>App de Finanzas Personales</h3>
+                        <p>Aplicación móvil para el seguimiento de gastos e inversiones con gráficos interactivos.</p>
+                        <div class="tags">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>Dart</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 3 -->
+                <article class="project-card">
+                    <div class="card-image">
+                        <img src="https://via.placeholder.com/600x400/1e293b/64748b?text=E-commerce+Tech"
+                            alt="Proyecto 3">
+                        <div class="card-overlay">
+                            <a href="#" class="btn-icon"><i class="fas fa-link"></i></a>
+                            <a href="#" class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>E-commerce Tecnológico</h3>
+                        <p>Tienda en línea completa con pasarela de pagos, carrito de compras y panel de administración.
+                        </p>
+                        <div class="tags">
+                            <span>Next.js</span>
+                            <span>Stripe</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="habilidades" class="skills">
+        <div class="container">
+            <h2 class="section-title">Habilidades Técnicas</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item"><i class="fab fa-html5"></i> HTML5</div>
+                        <div class="skill-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+                        <div class="skill-item"><i class="fab fa-react"></i> React</div>
+                        <div class="skill-item"><i class="fab fa-angular"></i> Angular</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item"><i class="fab fa-node"></i> Node.js</div>
+                        <div class="skill-item"><i class="fab fa-python"></i> Python / Django</div>
+                        <div class="skill-item"><i class="fas fa-database"></i> SQL</div>
+                        <div class="skill-item"><i class="fab fa-java"></i> Java</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Herramientas</h3>
+                    <div class="skill-list">
+                        <div class="skill-item"><i class="fab fa-git-alt"></i> Git</div>
+                        <div class="skill-item"><i class="fab fa-docker"></i> Docker</div>
+                        <div class="skill-item"><i class="fab fa-aws"></i> AWS</div>
+                        <div class="skill-item"><i class="fas fa-terminal"></i> Linux</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctame</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>¡Hablemos de tu proyecto!</h3>
+                    <p>Estoy disponible para nuevos retos y colaboraciones. ¡No dudes en escribirme!</p>
+                    <ul class="info-list">
+                        <li><i class="fas fa-envelope"></i>josemanzanod.19@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +51 959 136 727</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Lima, Perú</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/jose-m-b69bb92b1/" aria-label="Linkedin"
+                            class="btn-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Jose-Manzano-19/" aria-label="GitHub" class="btn-icon"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Mensaje" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Jose Manzano. Todos los derechos reservados.</p>
+            <p>Diseñado y desarrollado con <i class="fas fa-heart"></i></p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
