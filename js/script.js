@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const currentText = el.textContent;
                 let current = parseInt(currentText);
                 if (isNaN(current)) current = 0;
-                
+
                 if (current < goal) {
                     el.textContent = current + 1;
                 } else {
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Scroll Reveal Animation (Simple version)
     const revealElements = document.querySelectorAll('.project-card, .skill-item, .contact-wrapper, .section-title');
-    
+
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -99,4 +99,47 @@ document.addEventListener('DOMContentLoaded', () => {
         el.style.transition = 'all 0.6s ease-out';
         revealObserver.observe(el);
     });
+    // Contact Form Handling with EmailJS
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            // Change button text to indicate loading
+            const submitButton = contactForm.querySelector('button[type="submit"]');
+            const originalButtonText = submitButton.textContent;
+            submitButton.textContent = 'Enviando...';
+            submitButton.disabled = true;
+
+            // Prepare template parameters
+            // These names must match variables in your EmailJS email template
+            const templateParams = {
+                from_name: name,
+                from_email: email,
+                message: message,
+                to_name: 'Jose Manzano'
+            };
+
+            // Send email using EmailJS
+            // Replace 'YOUR_SERVICE_ID' and 'YOUR_TEMPLATE_ID' with actual values from EmailJS dashboard
+            emailjs.send('service_d2y7twt', 'template_u8yqmkk', templateParams)
+                .then(function () {
+                    alert('¡Mensaje enviado con éxito! Me pondré en contacto contigo pronto.');
+                    contactForm.reset();
+                }, function (error) {
+                    alert('Hubo un error al enviar el mensaje. Por favor intenta nuevamente o contáctame directamente a josemanzanod.19@gmail.com');
+                    console.error('EmailJS Error:', error);
+                })
+                .finally(function () {
+                    // Restore button state
+                    submitButton.textContent = originalButtonText;
+                    submitButton.disabled = false;
+                });
+        });
+    }
 });
